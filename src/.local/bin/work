@@ -1,0 +1,16 @@
+#!/usr/bin/env zsh
+set -e
+
+project=${1:?usage: work <project>}
+dir=$HOME/code/$project
+[[ -d $dir ]] || { print -u2 "work: no such project: $dir"; exit 1 }
+
+eval $(keychain --eval --quiet --agents ssh id_ed25519)
+
+pane=(wsl.exe -d $WSL_DISTRO_NAME --cd $dir -- $HOME/.local/bin/work-pane)
+
+wt.exe -w 0 \
+  new-tab --title claude $pane claude \; \
+  new-tab --title $project $pane pnpm dev \; \
+  split-pane -H --size 0.75 --title $project $pane code . \; \
+  focus-tab --previous
