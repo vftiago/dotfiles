@@ -124,7 +124,7 @@ Where it goes:
 
 - **GitHub:** read the issue's current body, append the `## Plan` section (and any decisions from step 3) to it, and write it back whole: `gh issue edit <n> --body-file <file>`. Change nothing else in the body. A part's plan is in its own issue's body from step 5.
 - **File:** append the `## Plan` section to the spec file.
-- **Jira:** fill the note's Plan, File map, Out of scope and QA impact sections, and set `Status: plan-ready`.
+- **Jira:** fill the note's Plan, File map, Out of scope and Impact notes sections, and set `Status: plan-ready`.
 
 ## 7. Finish
 

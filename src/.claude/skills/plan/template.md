@@ -75,6 +75,6 @@ Branch: <branch name if known>
 
 - <item>
 
-## 10. How to check, and QA impact notes (draft)
+## 10. Impact notes
 
-- <what a person looks at once the pull request is open; user-visible checks for QA>
+- <what the change affects that users or other parts of the system will notice>
