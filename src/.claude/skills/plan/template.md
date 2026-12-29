@@ -57,16 +57,15 @@ Branch: <branch name if known>
 
 ## 7. Plan
 
-### Step 1 — <title>
+<One pull request: `Branch:` and the `### Steps` list, as `plan-format.md` gives them. Several: one `## Part <k> — <title>` section each, with its own steps.>
 
-- Files: <paths>
-- Change: <what and why>
-- Pattern: <existing file to follow>
-- Verify: <how>
-
-### Step 2 — <title>
-
-...
+- [ ] **Step 1 — <title>**
+  - Files: <paths>
+  - Change: <what and why>
+  - Pattern: <existing file to follow>
+  - Verify: <a command and what it must show, or the behavior to observe and where>
+- [ ] **Step 2 — <title>**
+  - ...
 
 ## 8. File map
 
@@ -76,6 +75,6 @@ Branch: <branch name if known>
 
 - <item>
 
-## 10. QA impact notes (draft)
+## 10. How to check, and QA impact notes (draft)
 
-- <user-visible check>
+- <what a person looks at once the pull request is open; user-visible checks for QA>
