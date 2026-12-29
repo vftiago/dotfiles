@@ -1,4 +1,4 @@
-# Plan format
+# Plan template
 
 The plan is one `## Plan` section. Everything `/implement` needs is in it and in the spec above it.
 
