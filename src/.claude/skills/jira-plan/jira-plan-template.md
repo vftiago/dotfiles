@@ -57,16 +57,13 @@ Branch: <branch name if known>
 
 ## 7. Plan
 
-### Step 1 — <title>
-
-- Files: <paths>
-- Change: <what and why>
-- Pattern: <existing file to follow>
-- Verify: <how>
-
-### Step 2 — <title>
-
-...
+- [ ] **Step 1 — <title>**
+  - Files: <paths>
+  - Change: <what and why>
+  - Pattern: <existing file to follow>
+  - Verify: <how>
+- [ ] **Step 2 — <title>**
+  - ...
 
 ## 8. File map
 
