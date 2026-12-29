@@ -71,7 +71,7 @@ Use the `Explore` agent (thoroughness `medium`) to find the closest analogous fe
 
 ### 2.7 Write the context
 
-Write the note from `template.md` next to this file, filling the Links, Goal, Sources and Codebase sections. Set `Status: context`. Summaries plus links, never tool dumps. Quote acceptance criteria and copy verbatim.
+Write the note from `jira-plan-template.md` next to this file, filling the Links, Goal, Sources and Codebase sections. Set `Status: context`. Summaries plus links, never tool dumps. Quote acceptance criteria and copy verbatim.
 
 ## 3. Disambiguate with the user
 
