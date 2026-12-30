@@ -1,0 +1,9 @@
+{
+	"autoAdd": false,
+	"emojiFormat": "emoji",
+	"signedCommit": false,
+	"scopePrompt": false,
+	"gitmojisUrl": "https://gitmoji.dev/api/gitmojis",
+	"messagePrompt": false,
+	"capitalizeTitle": false
+}
